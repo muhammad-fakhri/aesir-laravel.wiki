@@ -3,10 +3,6 @@ Aesir is a web-based Anime Database Management System that have a purpose to let
 
 ## Pages
 Visit these page for more information about Aesir !
-- [Developer](github.com)
-
-## Development Tools
-1. PHP Laravel
-2. XAMPP
-3. MariaDB
-4. Visual Studio Code
+- [Developer](https://github.com/muhammad-fakhri/aesir-laravel/wiki/Developer)
+- [Development](https://github.com/muhammad-fakhri/aesir-laravel/wiki/Development)
+- [Codes Dictionary](https://github.com/muhammad-fakhri/aesir-laravel/wiki/Codes-Dictionary)
