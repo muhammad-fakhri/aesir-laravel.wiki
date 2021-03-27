@@ -53,8 +53,9 @@ There are several codes that are used to categorize anime in Aesir
 - 360p = 2 
 - 480p = 3 
 - 720p = 4 
-- 1080p = 5 
-- Else... = 6 
+- 1080p = 5
+- 4K/2160p = 6 
+- Else... = 7 
 
 ***
 
